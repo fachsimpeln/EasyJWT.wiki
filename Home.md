@@ -5,14 +5,12 @@ EasyJWT is intended to provide a version of JWT that is particularly **easy to i
 The library also supports the **symmetric encryption** of the JWT token with AES (using openssl), if confidential or sensitive information is to be stored in JWT.
 
 ## Let's Get Started
-* Overview
-* Install
-* Configuration
-* Create your first JWT
-  * Options
-  * Encryption
-* Read your first JWT
-  * Options
-  * Encryption
-* Library Documentation
-* More
+* [Home](https://github.com/fachsimpeln/EasyJWT/wiki)
+* [Install](https://github.com/fachsimpeln/EasyJWT/wiki/Install)
+* [Configuration](https://github.com/fachsimpeln/EasyJWT/wiki/Configuration)
+* [Create your first JWT](https://github.com/fachsimpeln/EasyJWT/wiki/Create-your-first-JWT)
+  * [The Data Object](https://github.com/fachsimpeln/EasyJWT/wiki/The-Data-Object)
+  * [The Settings Object](https://github.com/fachsimpeln/EasyJWT/wiki/The-Settings-Object)
+  * [The JWT object](https://github.com/fachsimpeln/EasyJWT/wiki/The-JWT-Object)
+* [Example Code](https://github.com/fachsimpeln/EasyJWT/wiki/Example-Code)
+* [Library Documentation](https://github.com/fachsimpeln/EasyJWT/wiki/Library-Documentation)
