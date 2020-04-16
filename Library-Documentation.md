@@ -46,7 +46,7 @@
 
 
 * Full name: \EasyJWT\Exception\CookieException
-* Parent class:
+* Parent class: Exception
 
 
 ## EncryptionException
@@ -56,7 +56,7 @@
 
 
 * Full name: \EasyJWT\Exception\EncryptionException
-* Parent class:
+* Parent class: Exception
 
 
 ## InvalidSignatureException
@@ -66,7 +66,7 @@
 
 
 * Full name: \EasyJWT\Exception\InvalidSignatureException
-* Parent class:
+* Parent class: Exception
 
 
 ## JWT
@@ -762,7 +762,7 @@ Returns true when signature is valid
 
 
 * Full name: \EasyJWT\Exception\MalformedInputException
-* Parent class:
+* Parent class: Exception
 
 
 
