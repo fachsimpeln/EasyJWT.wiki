@@ -1,16 +1,22 @@
 ## Description
-The options for the JWT are saved in this object. It contains the Signature Algorithm and it provides the header.
+The options for the JWT are saved in this object. It contains the signature algorithm, it provides the header and contains the reserved claims object.
 
 > This object is optional, if you don't define it, it will be automatically created with the default settings.
 
 ## Parameters
-The JWTOptions constructor accepts a string for the algorithm and that's it.
+The JWTOptions constructor accepts an optional string for the algorithm, an optional JWTReservedClaims object, an optional allow private claims option and that's it.
+
+```php
+JWTOptions::__construct( string $jwt_algorithm = "HS256",  $jwt_reserved_claims = null, boolean $allow_private_claims = true )
+```
 
 Parameter | Description
 -------- | --------
 `$jwt_algorithm` | The algorithm to use for signing
+`$jwt_reserved_claims` | JWTReservedClaims object which contains all reserved claims
+`$allow_private_claims` | Restricts claim names to those specified in the IANA JSON Web Token Registry when set to false
 
-The default value is HS256.
+The default value is HS256, allow private claims and only the IAT (issued at) reserved claim.
 
 ### Supported Algorithms
 Signing Algorithm | What is this? 
