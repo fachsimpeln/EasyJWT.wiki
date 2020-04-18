@@ -49,6 +49,12 @@ EasyJWT\JWT::$SECRET = bin2hex(
                        );
 ```
 
+### Encryption Key
+The library uses AES-256 in GCM mode provided by openssl for encryption.
+The key for this encryption is specified in `$ENCRYPTION_KEY`.
+
+Please choose a **secure and random password**, that has 256 bit. (generation like Signature Secret Generation for HS256).
+
 ## 2. Cookie Configuration
 
 EasyJWT automatically handles the cookies for you. (if you use EasyJWT for browser-authentication)
