@@ -3,7 +3,7 @@ All data is stored in a **Data Container Object** (JWTData), which also contains
 
 So this is the **first step** to create your first JWT.
 
-## Parameters for creating a new JWT
+## Parameters for creating a new JWTData object
 The JWTData constructor accepts an **array of the data** you want to save and the options object (JWTOptions).
 _(If the options are empty, it will use the default options.)_
 
