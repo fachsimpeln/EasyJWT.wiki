@@ -10,6 +10,11 @@ This object contains the settings for your JWT. Currently you can only set the a
 
 [Usage](https://github.com/fachsimpeln/EasyJWT/wiki/The-Settings-Object)
 
+## The Reserved Claims Object
+This object provides all reserved claims. These claims can be used to share information with other libraries - as they are mostly understood by any library - and, of course, to organize, validate and handle the JWTs.
+
+[Usage](https://github.com/fachsimpeln/EasyJWT/wiki/The-Reserved-Claims-Object)
+
 ## The Main JSON Web Token Class (JWT)
 After you have created your data container, the next step is to use the JWT to interact with it.
 
