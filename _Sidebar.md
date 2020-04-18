@@ -4,6 +4,7 @@
 * [Create your first JWT](https://github.com/fachsimpeln/EasyJWT/wiki/Create-your-first-JWT)
   * [The Data Object](https://github.com/fachsimpeln/EasyJWT/wiki/The-Data-Object)
   * [The Settings Object](https://github.com/fachsimpeln/EasyJWT/wiki/The-Settings-Object)
+  * [The Reserved Claims Object](https://github.com/fachsimpeln/EasyJWT/wiki/The-Reserved-Claims-Object)
   * [The JWT object](https://github.com/fachsimpeln/EasyJWT/wiki/The-JWT-Object)
 * [Example Code](https://github.com/fachsimpeln/EasyJWT/wiki/Example-Code)
 * [Library Documentation](https://github.com/fachsimpeln/EasyJWT/wiki/Library-Documentation)
