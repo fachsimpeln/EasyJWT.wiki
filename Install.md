@@ -1,3 +1,4 @@
+## Install via Composer
 The installation process is very simple.
 1. Just install the library via composer:
 
@@ -12,3 +13,11 @@ require __DIR__ . '/vendor/autoload.php';
 ```
 
 And you are done!
+
+## Install without Composer
+1. Clone this repository
+2. Include ./lib/JWT.inc.php
+
+```php
+require __DIR__ . '/lib/JWT.inc.php';
+```
