@@ -10,7 +10,7 @@ Here is a basic example code. You can also find this code in the [sample/](https
 ```php
 <?php
 
-     require './vendor/autoload.php';
+     require '../vendor/autoload.php';
 
      /* =========== INITIALIZE JWT AND CONFIGURE ============ */
 
@@ -29,6 +29,8 @@ Here is a basic example code. You can also find this code in the [sample/](https
      EasyJWT\JWT::$SSL = false;
      EasyJWT\JWT::$HTTP_ONLY = true;
 
+     // Reserved claims (for validating)
+     EasyJWT\JWT::$CLAIM_ISSUER = 'fachsimpeln';
 ?>
 ```
 
@@ -52,8 +54,10 @@ Here is a basic example code. You can also find this code in the [sample/](https
      $jwt_r_claims->SetClaim('EXP', time() + 30);
      // Be valid in 5 seconds, not immediately
      $jwt_r_claims->SetClaim('NBF', time() + 5);
-     // Issuer name
-     $jwt_r_claims->SetClaim('ISS', 'localhost');
+
+     /* To overwrite an automatically set reserved claim
+          $jwt_r_claims->SetClaim('ISS', 'localhost');
+     */
 
 
      // Options for the JWT (method)
@@ -82,6 +86,8 @@ Here is a basic example code. You can also find this code in the [sample/](https
           /*
                Read from string ($value)
                $jwt_data = new EasyJWT\JWTData($value);
+
+
                For encryption:
                $jwt_data = new EasyJWT\JWTDataEncrypted();
                or
