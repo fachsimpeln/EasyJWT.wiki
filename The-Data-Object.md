@@ -1,15 +1,15 @@
 ## Description
-All data is stored in a **Data Container Object** (JWTData), which also contains the **header**(JWTOptions) and the **signature** of the JWT.
+All claims are stored in a **Data Container Object** (JWTData), which also contains the **header** (JWTOptions) and the **signature** of the JWT.
 
 So this is the **first step** to create your first JWT.
 
 ## Parameters for creating a new JWTData object
-The JWTData constructor accepts an **array of the data** you want to save and the options object (JWTOptions).
+The JWTData constructor accepts an **array of the data** (the claims) you want to save and the options object (JWTOptions).
 _(If the options are empty, it will use the default options.)_
 
 Parameter | Description
 -------- | --------
-`$jwt_data` | The data (main content) as array for the JWT
+`$jwt_data` | The data (claims) as array for the JWT
 `$jwt_options`   | JWT Options object
 
 ### Creating a JWTData object
