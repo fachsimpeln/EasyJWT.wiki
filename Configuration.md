@@ -32,7 +32,11 @@ EasyJWT\JWT::$JWTAlgorithmWhitelist = ['HS512'];
 ```
 
 ### Signature Key
-The signature key should be **as long as the algorithm** you want to use specifies it:
+To sign the JWT the library needs a signature key. This key is **private** and must be set whenever you use the library. 
+
+_Not setting this secret up will result in a `SecurityException`_
+
+The signature key must be at least **as long as the algorithm** you want to use specifies it:
 Signing Algorithm | Key length 
 -------- | --------
 HS256   | 256 bit
@@ -41,6 +45,8 @@ HS512   | 512 bit
 none    | 0 bit _(not recommended)_
 
 The secret should be **completely random**, so you should use a **strong cryptographic random number generator** to generate the secret.
+
+> If you not change the secret, or the bit length is smaller than the required length, the library will throw a `SecurityException`.
 
 #### Sample Secret Generation for HS512:
 ```php
@@ -69,6 +75,16 @@ EasyJWT\JWT::$HTTP_ONLY = true;
 * `$JWT_COOKIE_NAME` is the** name of the cookie** as a string, by default EasyJWT
 * `$SSL` is a boolean, which, if set to true, **only allows cookie transfer via SSL** , by default false
 * `$HTTP_ONLY` is a boolean, which, if set to true,** only allows cookie access** via the **HTTP Protocol** - so that JavaScript has no access to it, by default true
+
+## 3. Reserved Claim Registration
+To automatically validate the reserved claims, some information must be given.
+
+Currently the reserved claims `exp`, `nbf` and `iss` will be automatically validated. The rest of the claim validation must be done with the actual software - not with this library.
+
+To validate the iss claim, you must set a issuer name in the configuration, setting this up is pretty easy:
+```php
+EasyJWT\JWT::$CLAIM_ISSUER = 'fachsimpeln';
+```
 
 
 ***
